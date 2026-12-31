@@ -1,7 +1,8 @@
 # Yuxin Zhu
 
-**Student · Artificial Intelligence**
-College of Information Science and Technology, Jinan University, Guangzhou, China
+**Student · Artificial Intelligence**<br>
+College of Information Science and Technology, Jinan University<br>
+Guangzhou, China
 
 ---
 
