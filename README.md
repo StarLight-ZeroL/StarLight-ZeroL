@@ -1,16 +1,19 @@
-## Hi there 👋
+# Yuxin Zhu
 
-<!--
-**StarLight-ZeroL/StarLight-ZeroL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Student · Artificial Intelligence**
+College of Information Science and Technology, Jinan University, Guangzhou, China
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I am a student at the College of Information Science and Technology, Jinan University, China. My research focuses on **Artificial Intelligence**.
+
+## Research Interests
+
+- Artificial Intelligence
+
+## Contact
+
+- **Email:** zhuyuxin@stu2026.jnu.edu.cn
+- **Affiliation:** College of Information Science and Technology, Jinan University
