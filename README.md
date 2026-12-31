@@ -1,20 +1,20 @@
 # Yuxin Zhu
 
-**Student · Artificial Intelligence**<br>
-College of Information Science and Technology, Jinan University<br>
+**Graduate Student · Multimodal Learning**<br>
+Guangdong Institute of Smart Education, Jinan University<br>
 Guangzhou, China
 
 ---
 
 ## About
 
-I am a student at the College of Information Science and Technology, Jinan University, China. My research focuses on **Artificial Intelligence**.
+I am a graduate student at the **Guangdong Institute of Smart Education, Jinan University**, China. My research focuses on **multimodal learning** — how models can understand and integrate information across different modalities.
 
 ## Research Interests
 
-- Artificial Intelligence
+- Multimodal Learning
 
 ## Contact
 
 - **Email:** zhuyuxin@stu2026.jnu.edu.cn
-- **Affiliation:** College of Information Science and Technology, Jinan University
+- **Affiliation:** Guangdong Institute of Smart Education, Jinan University
